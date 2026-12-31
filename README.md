@@ -2,7 +2,9 @@
 
 **Play your PC & Steam games at a smaller footprint — without unpacking them back to disk.**
 
-Sou is a free beta lossless storage utility for Windows. It compresses supported PC/Steam games into a compact `.px` package and transparently connects them back to your original Steam folder so you can close Sou, reboot your PC, and launch your games normally via **Steam [Play]** or your existing desktop shortcuts.
+Sou is a free beta lossless storage utility for Windows. It compresses supported PC/Steam games into a compact `.px` package and transparently connects them back to your original game folder.
+
+> **Not a game launcher:** You do **not** launch games through Sou, and you do **not** need to keep Sou open. Once a game is connected, just close Sou and play normally from **Steam [Play]** or your desktop shortcut — even after rebooting your PC. You only need to open Sou again to compress another game or restore one.
 
 > **Beta Status (`v0.1a`)** — Free for personal use. Looking for community testers to report which games work best, how much space you saved, and any bugs you run into!
 
@@ -35,7 +37,7 @@ Sou is a free beta lossless storage utility for Windows. It compresses supported
 4. **Click `Start compression`**, then connect it to your original Steam folder from **Results / My games**:
    - **Safe Backup Mode (Default):** Keeps your original game folder untouched right next to it so you can restore in 1 click (~0.1s).
    - **Space Reclaim Mode:** Frees the original disk space after verification. Clicking **Disconnect & restore** later cleanly unpacks the game back to its original state and preserves any saves made while playing.
-5. **Close Sou and play normally** from Steam or your desktop shortcut!
+5. **Close Sou and play as usual:** You don't launch games through Sou — just click **Play** in Steam or double-click your normal desktop shortcut (stays connected even after a reboot).
 
 <p align="center">
   <img src="docs/images/02_add_game.jpg" alt="Sou Add Game & Compatibility Check" width="760" />
