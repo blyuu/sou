@@ -1,0 +1,23 @@
+========================================================================
+THIRD-PARTY OPEN SOURCE SOFTWARE LICENSES & NOTICES
+========================================================================
+
+1. Dokan Library (Dokany 2.x — dokan2.dll / dokan2.sys)
+   - Website / Source Code: https://github.com/dokan-dev/dokany
+   - License: GNU Lesser General Public License v3.0 (LGPL-3.0) / MIT
+   - Integration: This application dynamically loads the unmodified
+     `dokan2.dll` at runtime. Users may freely replace `dokan2.dll`
+     with a compatible modified version in accordance with LGPL-3.0.
+
+2. Permissive Rust & Native Libraries (MIT / Apache-2.0 / BSD / CC0 / ISC)
+   - zstd / zstd-sys (BSD-3-Clause / MIT)
+   - lz4_flex (MIT)
+   - xz2 / lzma-sys (MIT / Apache-2.0 / Public Domain)
+   - flate2 (MIT / Apache-2.0)
+   - blake3 (CC0-1.0 / Apache-2.0)
+   - rayon (MIT / Apache-2.0)
+   - eframe / egui (MIT / Apache-2.0)
+   - wgpu (MIT / Apache-2.0)
+   - libloading (ISC)
+   - sha2 / rfd / windows-sys (MIT / Apache-2.0)
+========================================================================
