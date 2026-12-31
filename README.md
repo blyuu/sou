@@ -6,6 +6,10 @@ Sou is a free beta lossless storage utility for Windows. It compresses supported
 
 > **Beta Status (`v0.1a`)** — Free for personal use. Looking for community testers to report which games work best, how much space you saved, and any bugs you run into!
 
+<p align="center">
+  <img src="docs/images/01_home.jpg" alt="Sou Home Screen" width="760" />
+</p>
+
 ---
 
 ## Download
@@ -20,13 +24,28 @@ Sou is a free beta lossless storage utility for Windows. It compresses supported
 
 ## How to Use
 
-1. **Install & Launch Sou** using `Sou_Setup.exe`.
-2. **Select your game folder** (e.g. a Steam game folder) and pick where to save the `.px` file (can be on another drive — putting `.px` on an SSD even speeds up games originally stored on an HDD!).
-3. **Run the 3-Second Compatibility Check** to verify whether the game is a good candidate before spending any time compressing.
-4. **Compress & Connect** to your original Steam folder.
+1. **Install & Launch Sou** using `Sou_Setup.exe`, then click **`+ Add game`**.
+2. **Select your game folder** and choose where to save the `.px` file (must be outside the game folder — putting `.px` on an SSD even speeds up games originally stored on an HDD!).
+   - **Steam folder examples:**
+     - `C:\Program Files (x86)\Steam\steamapps\common\<Game Name>`
+     - `D:\Steam\steamapps\common\<Game Name>`
+     - `D:\SteamLibrary\steamapps\common\<Game Name>`
+   - *Quick tip: In Steam, right-click any game → **Manage** → **Browse local files** to see its exact folder path.*
+3. **Click `Analyze game`** (3-second compatibility check) to verify whether the game is a good candidate before spending time compressing.
+4. **Click `Start compression`**, then connect it to your original Steam folder from **Results / My games**:
    - **Safe Backup Mode (Default):** Keeps your original game folder untouched right next to it so you can restore in 1 click (~0.1s).
-   - **Space Reclaim Mode:** Frees the original disk space after verification. Clicking **Restore** later cleanly unpacks the game back to its original state and preserves any saves made while playing.
+   - **Space Reclaim Mode:** Frees the original disk space after verification. Clicking **Disconnect & restore** later cleanly unpacks the game back to its original state and preserves any saves made while playing.
 5. **Close Sou and play normally** from Steam or your desktop shortcut!
+
+<p align="center">
+  <img src="docs/images/02_add_game.jpg" alt="Sou Add Game & Compatibility Check" width="760" />
+</p>
+
+### Real Example (*Limbus Company* — `-37.55%`, `4.37 GB` Saved)
+
+<p align="center">
+  <img src="docs/images/03_result.png" alt="Limbus Company Compression Result" width="760" />
+</p>
 
 ---
 
@@ -34,7 +53,7 @@ Sou is a free beta lossless storage utility for Windows. It compresses supported
 
 | Category | Works? | Examples & Notes |
 | :--- | :---: | :--- |
-| **Unencrypted PC / Steam Games** (no kernel anti-cheat) | **Yes** | *Limbus Company* (`11.59 GB → 7.26 GB`, **-37.3%** verified), *Baldur's Gate 3*, *Cyberpunk 2077*, *Starfield*, *Fallout 4*, *Skyrim*, *Skul*, *Hollow Knight*, many Unity & Unreal single-player games |
+| **Unencrypted PC / Steam Games** (no kernel anti-cheat) | **Yes** | *Limbus Company* (`11.63 GB → 7.26 GB`, **-37.55%** verified), *Baldur's Gate 3*, *Cyberpunk 2077*, *Starfield*, *Fallout 4*, *Skyrim*, *Skul*, *Hollow Knight*, many Unity & Unreal single-player games |
 | **Encrypted / Kernel Anti-Cheat Games** | **No** | *Genshin Impact*, *Valorant*, *Wuthering Waves*, *PUBG*, *Red Dead Redemption 2*, *Monster Hunter: World (Iceborne)*, *Elden Ring (EAC)*. Sou's built-in 3-second scanner flags these automatically so you don't waste time. |
 
 ---
