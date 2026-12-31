@@ -14,9 +14,9 @@ Sou is a free beta lossless storage utility for Windows. It compresses supported
 
 ## Download
 
-- **Windows 10 / 11 (64-bit):** Download **`Sou_Setup.exe`** from the [Releases page](https://github.com/blyuu/sou/releases) (or `release/Sou_Setup.exe`).
+- **Windows 10 / 11 (64-bit):** Download **`Sou_Setup.exe`** from the [Releases page](https://github.com/blyuu/sou/releases).
 - **Zero extra downloads required:** The installer automatically checks for the free open-source **Dokan 2** virtual filesystem driver and installs it for you if it is not already on your PC.
-- **Checksums:** See [`release/SHA256SUMS.txt`](release/SHA256SUMS.txt).
+- **Checksums:** `SHA256SUMS.txt` is attached to each release on the [Releases page](https://github.com/blyuu/sou/releases).
 
 > *Note: Because this is an early indie beta without a commercial code-signing certificate yet, Windows SmartScreen may show an "Unknown Publisher" prompt on first run.*
 
